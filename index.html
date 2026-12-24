@@ -26,8 +26,8 @@ main { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidd
 .fish img { width: 50%; }
 @keyframes swim { from { transform: translateX(-50%); } }
 
-.stand { height: 45%; left: 60%; top: 25.5%; transform: rotate(4deg); transform-origin: 50% 100%; animation: sway 13s ease-in-out infinite alternate; }
-@keyframes sway { from { transform: rotate(2deg); } to { transform: rotate(6deg); } }
+.stand { height: 47%; left: 60%; top: 20%; transform: rotate(3deg); transform-origin: 50% 100%; animation: sway 13s ease-in-out infinite alternate; }
+@keyframes sway { from { transform: rotate(1.5deg); } to { transform: rotate(4.5deg); } }
 
 /* Two film photos resting on the dark rock either side of the cave mouth. They only just move. */
 .photo { animation: rest 24s ease-in-out infinite alternate; }
@@ -50,7 +50,7 @@ a:focus-visible { outline: 2px solid; outline-offset: 4px; }
   .scene::after { content: ""; position: absolute; inset: 0; background: linear-gradient(var(--cave), transparent 14%, transparent 82%, var(--cave)); }
   h1 img { width: 100%; max-width: 560px; }
   .bommy { left: 28%; top: 58%; width: 21%; }
-  .wake { left: 66%; top: 60%; width: 10.5%; }
+  .wake { left: 71%; top: 60%; width: 10%; }
 }
 @media (max-width: 640px) {
   .columns { grid-template-columns: 1fr; }
@@ -67,8 +67,8 @@ a:focus-visible { outline: 2px solid; outline-offset: 4px; }
   <div class="scene" aria-hidden="true">
     <img class="sky" src="scene.jpg" alt="">
     <div class="fish"><img src="fish.webp" alt=""><img src="fish.webp" alt=""></div>
-    <img class="stand" src="board-honey.webp" alt="">
     <img class="cave" src="cave.webp" alt="">
+    <img class="stand" src="board-hare.webp" alt="">
     <img class="photo bommy" src="film-bommy.jpg" alt="">
     <img class="photo wake" src="film-wake.jpg" alt="">
   </div>
